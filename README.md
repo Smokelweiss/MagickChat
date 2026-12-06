@@ -57,7 +57,7 @@ Donatello, Sponsr, Buy Me a Coffee and GoFundMe.
 ## Install
 
 Download the latest build from
-**[MagickChat Releases](https://github.com/Smokelweiss/MagickChat-Releases/releases)**:
+**[MagickChat Releases](https://github.com/Smokelweiss/MagickChat/releases)**:
 
 | File | Use it if you want… |
 | --- | --- |
