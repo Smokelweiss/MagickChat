@@ -57,7 +57,7 @@ Buy Me a Coffee та GoFundMe.
 ## Встановлення
 
 Завантажте останню збірку з
-**[MagickChat Releases](https://github.com/Smokelweiss/MagickChat-Releases/releases)**:
+**[MagickChat Releases](https://github.com/Smokelweiss/MagickChat/releases)**:
 
 | Файл | Коли він потрібен |
 | --- | --- |
