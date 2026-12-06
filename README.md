@@ -61,8 +61,8 @@ Download the latest build from
 
 | File | Use it if you want… |
 | --- | --- |
-| `MagickChat-Setup-1.0.0-x64.exe` | A normal install with Start-menu and desktop shortcuts, plus automatic updates |
-| `MagickChat-Portable-1.0.0-x64.exe` | A single file you can run from anywhere, no install |
+| `MagickChat-Setup-1.0.1-x64.exe` | A normal install with Start-menu and desktop shortcuts, plus automatic updates |
+| `MagickChat-Portable-1.0.1-x64.exe` | A single file you can run from anywhere, no install |
 
 - **No administrator rights.** The installer puts the app in your user profile.
 - **Updates apply on restart.** Background checks, a status line in
@@ -70,7 +70,7 @@ Download the latest build from
 - **Verify the download.** `SHA256SUMS.txt` sits next to every release:
 
 ```powershell
-Get-FileHash .\MagickChat-Setup-1.0.0-x64.exe -Algorithm SHA256
+Get-FileHash .\MagickChat-Setup-1.0.1-x64.exe -Algorithm SHA256
 ```
 
 ### SmartScreen
