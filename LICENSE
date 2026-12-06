@@ -1,0 +1,79 @@
+MAGICKCHAT END USER LICENSE AGREEMENT
+
+Copyright (c) 2026 MagickChat. All rights reserved.
+
+This software, including its program code, interface, design, documentation,
+icons and any updates (the "Software"), is proprietary. It is distributed free
+of charge, but it is not open source and it is not public domain.
+
+1. GRANT OF USE
+
+   You are granted a personal, non-exclusive, non-transferable, revocable and
+   limited right to download and use the Software, free of charge, for personal
+   or business purposes, including while streaming or creating content. This
+   right covers the binary build distributed by the copyright holder and the
+   updates supplied through the built-in update channel.
+
+2. RESTRICTIONS
+
+   You may not:
+
+   a) copy, redistribute, publish, upload, mirror, sell, rent, lease,
+      sublicense, bundle or otherwise make the Software available to third
+      parties, in whole or in part;
+   b) modify, adapt, translate, decompile, disassemble, reverse engineer or
+      create derivative works from the Software, or attempt to derive its
+      source code, except to the extent such restriction is prohibited by
+      mandatory law;
+   c) remove, alter or hide any copyright, trademark or proprietary notice;
+   d) use the Software or any part of it to create, train or improve a
+      competing product or service;
+   e) bypass, disable or interfere with the update channel, code signature or
+      any technical protection measure;
+   f) claim authorship of the Software or register its name, logo or interface
+      as your own.
+
+3. OWNERSHIP
+
+   All rights, title and interest in and to the Software remain with the
+   copyright holder. You receive only the limited right of use described in
+   section 1. No other rights are granted, whether by implication, estoppel or
+   otherwise.
+
+4. UPDATES AND CHANGES
+
+   The copyright holder may publish updates, change features or discontinue
+   the Software at any time. This license applies to every update unless the
+   update is supplied with a separate license.
+
+5. THIRD-PARTY COMPONENTS
+
+   The Software includes third-party components distributed under their own
+   licenses. Those components remain governed by their respective licenses; see
+   THIRD_PARTY_NOTICES.md. Nothing in this license restricts rights you have
+   under those licenses.
+
+6. NO WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+   PURPOSE, TITLE AND NON-INFRINGEMENT. YOU USE THE SOFTWARE AT YOUR OWN RISK.
+
+7. LIMITATION OF LIABILITY
+
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER
+   SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR
+   PUNITIVE DAMAGES, OR FOR ANY LOSS OF DATA, PROFITS, REVENUE OR GOODWILL,
+   ARISING OUT OF OR RELATED TO THE SOFTWARE, EVEN IF ADVISED OF THE
+   POSSIBILITY OF SUCH DAMAGES.
+
+8. TERMINATION
+
+   This license terminates automatically if you breach any of its terms. On
+   termination you must stop using the Software and delete all copies in your
+   possession.
+
+9. CONTACT
+
+   For permission requests that fall outside this license, contact the
+   copyright holder through the official MagickChat distribution page.
