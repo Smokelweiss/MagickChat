@@ -75,8 +75,8 @@ Download the latest build from
 
 | File | Use it if you want… |
 | --- | --- |
-| `MagickChat-Setup-0.1.0-x64.exe` | A normal install with Start-menu and desktop shortcuts, plus automatic updates |
-| `MagickChat-Portable-0.1.0-x64.exe` | A single file you can run from anywhere, no install |
+| `MagickChat-Setup-0.1.1-x64.exe` | A normal install with Start-menu and desktop shortcuts, plus automatic updates |
+| `MagickChat-Portable-0.1.1-x64.exe` | A single file you can run from anywhere, no install |
 
 - **No administrator rights.** The installer writes to your user profile.
 - **Updates apply on restart.** Background checks, with a status line in Settings → Updates.
